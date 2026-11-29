@@ -1,0 +1,391 @@
+== continuous-s1-part1.mp3: eps [1, 2, 3, 4, 5, 6, 7] total 1:56:47 (7007.3s)
+   built: dur 7007.3s (expect 7007.3s, diff +0.00s) sr=44100 size=84089148 (80.2 MB) md5=f7df66ba9d119e5dc2341108e90052bb
+== continuous-s1-part2.mp3: eps [8, 9, 10, 11, 12, 13, 14] total 1:54:03 (6842.7s)
+   built: dur 6842.7s (expect 6842.7s, diff -0.00s) sr=44100 size=82112724 (78.3 MB) md5=09e180e221f69b335ce82bb2ea9f1cf1
+== continuous-s1-part3.mp3: eps [15, 16, 17, 18] total 1:35:30 (5729.7s)
+   built: dur 5729.7s (expect 5729.7s, diff -0.00s) sr=44100 size=68757360 (65.6 MB) md5=360797afb4cd14591d3aa8b3225416e6
+== continuous-s1-part4.mp3: eps [19, 20, 21] total 1:41:09 (6069.0s)
+   built: dur 6069.0s (expect 6069.0s, diff +0.00s) sr=44100 size=72828701 (69.5 MB) md5=f09a6e6cdde8d9335f5d98c54b649696
+== continuous-s2-part1.mp3: eps [22, 23, 24, 25] total 2:06:17 (7576.6s)
+   built: dur 7576.6s (expect 7576.6s, diff +0.00s) sr=44100 size=90919960 (86.7 MB) md5=1ac7ee2d928b2f0b988a893dd4a597ce
+== continuous-s2-part2.mp3: eps [27, 28, 29, 30, 31] total 1:57:51 (7070.5s)
+   built: dur 7070.6s (expect 7070.5s, diff +0.06s) sr=44100 size=84848057 (80.9 MB) md5=b144a98ada5008d6b2909325472fdb59
+== continuous-s2-part3.mp3: eps [26, 32, 33] total 1:15:04 (4504.2s)
+   built: dur 4504.3s (expect 4504.2s, diff +0.04s) sr=44100 size=54052198 (51.5 MB) md5=98ee09a0abb14ab60ce2a2de3c9b4373
+== continuous-s2-part4.mp3: eps [34, 37, 39, 40, 46] total 2:04:05 (7444.8s)
+   built: dur 7444.8s (expect 7444.8s, diff -0.00s) sr=44100 size=89338820 (85.2 MB) md5=bba2947d43a3c7183bcf9a2c55ffe7e6
+== continuous-s2-part5.mp3: eps [35, 36, 41, 42, 47] total 1:53:25 (6804.8s)
+   built: dur 6804.8s (expect 6804.8s, diff -0.00s) sr=44100 size=81657880 (77.9 MB) md5=00a0177f0bb088e1d63433e2b3229cd5
+== continuous-s2-part6.mp3: eps [43, 44, 45, 38, 48] total 2:11:59 (7919.4s)
+   built: dur 7919.4s (expect 7919.4s, diff +0.00s) sr=44100 size=95033305 (90.6 MB) md5=b3a81a6663d24d61666ae90414dad97e
+== continuous-s2-part7.mp3: eps [49, 50, 51, 52, 53, 54] total 2:05:03 (7502.9s)
+   built: dur 7502.9s (expect 7502.9s, diff +0.00s) sr=44100 size=90035349 (85.9 MB) md5=066bd9373920bc80f07b314ce905a41b
+== continuous-s2-part8.mp3: eps [55, 56, 57, 58, 59] total 1:59:39 (7179.0s)
+   built: dur 7179.0s (expect 7179.0s, diff +0.00s) sr=44100 size=86148642 (82.2 MB) md5=f9d4dd87b8fc6ee298ed2e286196932d
+== continuous-s2-part9.mp3: eps [60, 61, 62, 63] total 2:01:03 (7263.3s)
+   built: dur 7263.3s (expect 7263.3s, diff +0.00s) sr=44100 size=87160521 (83.1 MB) md5=4a9f7b610e5f7f33cc7d8234dbdc343d
+== continuous-s2-part10.mp3: eps [64] total 0:19:40 (1180.3s)
+   built: dur 1180.3s (expect 1180.3s, diff +0.00s) sr=44100 size=14164786 (13.5 MB) md5=ad3ca95674ceabd1d00c7f15d0456101
+== manifest ==
+[
+ {
+  "file": "continuous-s1-part1.mp3",
+  "season": "s1",
+  "part": 1,
+  "episodes": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "titles": [
+   "Just One Sip",
+   "Five Finger Discount",
+   "Behind My Back",
+   "One Night Only",
+   "Crossing the Line",
+   "Don't Just Watch",
+   "Dressed to Impress"
+  ],
+  "starts": [
+   0.0,
+   1379.93,
+   2457.66,
+   3370.12,
+   4327.75,
+   5126.67,
+   5985.23
+  ],
+  "dur": 7007.35
+ },
+ {
+  "file": "continuous-s1-part2.mp3",
+  "season": "s1",
+  "part": 2,
+  "episodes": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "titles": [
+   "More Than a Number",
+   "Seen at Church",
+   "Church Face",
+   "What's in Your Lunch?",
+   "The Final Whistle",
+   "The Other Side of the Pew",
+   "All A's"
+  ],
+  "starts": [
+   0.0,
+   889.95,
+   2176.88,
+   3039.31,
+   3828.61,
+   4715.75,
+   5835.25
+  ],
+  "dur": 6842.67
+ },
+ {
+  "file": "continuous-s1-part3.mp3",
+  "season": "s1",
+  "part": 3,
+  "episodes": [
+   15,
+   16,
+   17,
+   18
+  ],
+  "titles": [
+   "The Algorithm",
+   "Still Welcome",
+   "Not My Church",
+   "Because I Said So"
+  ],
+  "starts": [
+   0.0,
+   1001.52,
+   2568.34,
+   4165.5
+  ],
+  "dur": 5729.7
+ },
+ {
+  "file": "continuous-s1-part4.mp3",
+  "season": "s1",
+  "part": 4,
+  "episodes": [
+   19,
+   20,
+   21
+  ],
+  "titles": [
+   "Where Were You, God?",
+   "The Better Revenge",
+   "Not Your Enemy"
+  ],
+  "starts": [
+   0.0,
+   2085.15,
+   3937.05
+  ],
+  "dur": 6068.98
+ },
+ {
+  "file": "continuous-s2-part1.mp3",
+  "season": "s2",
+  "part": 1,
+  "episodes": [
+   22,
+   23,
+   24,
+   25
+  ],
+  "titles": [
+   "Everybody Was Invited (Mini Movie)",
+   "The Thing in the Dark",
+   "The Replacement",
+   "Just One More Chance"
+  ],
+  "starts": [
+   0.0,
+   2500.1,
+   4607.2,
+   6276.3
+  ],
+  "dur": 7576.6
+ },
+ {
+  "file": "continuous-s2-part2.mp3",
+  "season": "s2",
+  "part": 2,
+  "episodes": [
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "titles": [
+   "Between Two Homes",
+   "Not Your Secret",
+   "What's Playing?",
+   "Just Between Us",
+   "When Heaven Is Quiet"
+  ],
+  "starts": [
+   0.0,
+   1290.02,
+   2892.62,
+   4295.16,
+   5975.5
+  ],
+  "dur": 7070.59
+ },
+ {
+  "file": "continuous-s2-part3.mp3",
+  "season": "s2",
+  "part": 3,
+  "episodes": [
+   26,
+   32,
+   33
+  ],
+  "titles": [
+   "The Empty Chair",
+   "The Screenshot",
+   "The Game He Couldn't Play"
+  ],
+  "starts": [
+   0.0,
+   1161.61,
+   2669.89
+  ],
+  "dur": 4504.27
+ },
+ {
+  "file": "continuous-s2-part4.mp3",
+  "season": "s2",
+  "part": 4,
+  "episodes": [
+   34,
+   37,
+   39,
+   40,
+   46
+  ],
+  "titles": [
+   "When No One Is Watching",
+   "Not Pretty Enough",
+   "The Perfect Picture",
+   "The Empty Pew",
+   "The Rumour Wasn't True"
+  ],
+  "starts": [
+   0.0,
+   1890.12,
+   3460.15,
+   4425.68,
+   5943.52
+  ],
+  "dur": 7444.84
+ },
+ {
+  "file": "continuous-s2-part5.mp3",
+  "season": "s2",
+  "part": 5,
+  "episodes": [
+   35,
+   36,
+   41,
+   42,
+   47
+  ],
+  "titles": [
+   "You're Not Invited",
+   "God Told Me You're The One",
+   "Where Do I Belong?",
+   "The Pastor's Favourite",
+   "Boys Will Be Boys"
+  ],
+  "starts": [
+   0.0,
+   1339.23,
+   2587.16,
+   3825.16,
+   5378.26
+  ],
+  "dur": 6804.76
+ },
+ {
+  "file": "continuous-s2-part6.mp3",
+  "season": "s2",
+  "part": 6,
+  "episodes": [
+   43,
+   44,
+   45,
+   38,
+   48
+  ],
+  "titles": [
+   "Sabbath Double Life",
+   "I Don't Feel Forgiven",
+   "Man Up",
+   "Beyond the Screen",
+   "The Face in the Mirror"
+  ],
+  "starts": [
+   0.0,
+   1565.6,
+   2917.72,
+   4265.82,
+   6139.74
+  ],
+  "dur": 7919.36
+ },
+ {
+  "file": "continuous-s2-part7.mp3",
+  "season": "s2",
+  "part": 7,
+  "episodes": [
+   49,
+   50,
+   51,
+   52,
+   53,
+   54
+  ],
+  "titles": [
+   "The Road Ahead",
+   "The Open Door",
+   "The Words Between Us",
+   "Ready to Say Yes",
+   "Slow to Anger",
+   "A Seat at the Table"
+  ],
+  "starts": [
+   0.0,
+   1026.71,
+   1855.47,
+   3220.63,
+   4823.8,
+   5899.3
+  ],
+  "dur": 7502.87
+ },
+ {
+  "file": "continuous-s2-part8.mp3",
+  "season": "s2",
+  "part": 8,
+  "episodes": [
+   55,
+   56,
+   57,
+   58,
+   59
+  ],
+  "titles": [
+   "Still My Grandma",
+   "Clocked In",
+   "Miles Apart, Still Friends",
+   "The Echo We Leave",
+   "The Song Behind the Door"
+  ],
+  "starts": [
+   0.0,
+   1086.12,
+   3031.6,
+   4122.61,
+   5767.37
+  ],
+  "dur": 7178.99
+ },
+ {
+  "file": "continuous-s2-part9.mp3",
+  "season": "s2",
+  "part": 9,
+  "episodes": [
+   60,
+   61,
+   62,
+   63
+  ],
+  "titles": [
+   "When Attention Isn't Love",
+   "The Name on the Box",
+   "Room for One More",
+   "The Sister I Almost Lost"
+  ],
+  "starts": [
+   0.0,
+   1163.46,
+   2858.11,
+   4205.94
+  ],
+  "dur": 7263.32
+ },
+ {
+  "file": "continuous-s2-part10.mp3",
+  "season": "s2",
+  "part": 10,
+  "episodes": [
+   64
+  ],
+  "titles": [
+   "The Field Trip"
+  ],
+  "starts": [
+   0.0
+  ],
+  "dur": 1180.33
+ }
+]

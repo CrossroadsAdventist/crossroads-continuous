@@ -39,6 +39,15 @@ for season, dep in [("s1", "player-deploy-s1"), ("s2", "player-deploy-s2")]:
         p = BASE / dep / e["file"]
         items.append({"n": e["n"], "title": e["title"], "file": str(p), "dur": dur(p)})
     seasons[season] = items
+# Season 3 audio lives in the S2 repo (absolute URLs in the S3 manifest);
+# its episodes belong to the s2 chunk stream (parts 9+10 serve as the S3
+# chunks). Map each S3 file URL to its local copy in the S2 repo.
+s3eps = json.loads((BASE / "player-deploy-s3" / "episodes.json").read_text())
+for e in s3eps:
+    fname = e["file"].rsplit("/", 1)[-1]
+    p = BASE / "player-deploy-s2" / fname
+    seasons["s2"].append({"n": e["n"], "title": e["title"], "file": str(p), "dur": dur(p)})
+seasons["s2"].sort(key=lambda it: it["n"])
 
 manifest = []
 for season in ["s1", "s2"]:
