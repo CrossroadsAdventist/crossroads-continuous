@@ -349,14 +349,17 @@
   "season": "s2",
   "part": 10,
   "episodes": [
-   64
+   64,
+   65
   ],
   "titles": [
-   "The Field Trip"
+   "The Field Trip",
+   "The Welcome Party"
   ],
   "starts": [
-   0.0
+   0.0,
+   1180.33
   ],
-  "dur": 1180.33
+  "dur": 1902.87
  }
 ]
