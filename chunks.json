@@ -350,16 +350,19 @@
   "part": 10,
   "episodes": [
    64,
-   65
+   65,
+   66
   ],
   "titles": [
    "The Field Trip",
-   "The Welcome Party"
+   "The Welcome Party",
+   "The For Sale Sign"
   ],
   "starts": [
    0.0,
-   1180.33
+   1180.33,
+   1902.87
   ],
-  "dur": 1902.87
+  "dur": 3503.53
  }
 ]
