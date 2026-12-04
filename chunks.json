@@ -364,5 +364,20 @@
    1902.87
   ],
   "dur": 3503.53
+ },
+ {
+  "file": "continuous-s2-part11.mp3",
+  "season": "s2",
+  "part": 11,
+  "episodes": [
+   69
+  ],
+  "titles": [
+   "Twice the Trouble"
+  ],
+  "starts": [
+   0.0
+  ],
+  "dur": 1377.01
  }
 ]
