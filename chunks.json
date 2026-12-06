@@ -351,19 +351,25 @@
   "episodes": [
    64,
    65,
-   66
+   66,
+   67,
+   68
   ],
   "titles": [
    "The Field Trip",
    "The Welcome Party",
-   "The For Sale Sign"
+   "The For Sale Sign",
+   "The Mirror, Part 1",
+   "The Mirror, Part 2"
   ],
   "starts": [
    0.0,
    1180.33,
-   1902.87
+   1902.87,
+   3503.53,
+   5171.22
   ],
-  "dur": 3503.53
+  "dur": 7181.49
  },
  {
   "file": "continuous-s2-part11.mp3",
