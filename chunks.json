@@ -376,14 +376,17 @@
   "season": "s2",
   "part": 11,
   "episodes": [
-   69
+   69,
+   71
   ],
   "titles": [
-   "Twice the Trouble"
+   "Twice the Trouble",
+   "One Night in Charge"
   ],
   "starts": [
-   0.0
+   0.0,
+   1377.01
   ],
-  "dur": 1377.01
+  "dur": 4416.34
  }
 ]
