@@ -88,6 +88,8 @@ for season in ["s1", "s2"]:
                         last.append(it)
                     else:
                         pinned.append([it])
+            for ch in pinned:
+                ch.sort(key=lambda it: it["n"])  # Ep70 landed after Ep71: keep chunk order numeric
             for j, ch in enumerate(pinned, 1):
                 old = ex[j - 1] if j - 1 < len(ex) else None
                 if old is None or [it["n"] for it in ch] != old["episodes"]:

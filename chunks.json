@@ -241,24 +241,24 @@
   "season": "s2",
   "part": 6,
   "episodes": [
+   38,
    43,
    44,
    45,
-   38,
    48
   ],
   "titles": [
+   "Beyond the Screen",
    "Sabbath Double Life",
    "I Don't Feel Forgiven",
    "Man Up",
-   "Beyond the Screen",
    "The Face in the Mirror"
   ],
   "starts": [
    0.0,
-   1565.6,
-   2917.72,
-   4265.82,
+   1873.92,
+   3439.52,
+   4791.64,
    6139.74
   ],
   "dur": 7919.36
@@ -377,16 +377,22 @@
   "part": 11,
   "episodes": [
    69,
-   71
+   70,
+   71,
+   72
   ],
   "titles": [
    "Twice the Trouble",
-   "One Night in Charge"
+   "Always Second",
+   "One Night in Charge",
+   "The Potluck Promise"
   ],
   "starts": [
    0.0,
-   1377.9
+   1377.9,
+   2583.52,
+   5622.85
   ],
-  "dur": 4417.24
+  "dur": 6987.71
  }
 ]
