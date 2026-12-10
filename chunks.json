@@ -402,18 +402,21 @@
   "episodes": [
    73,
    74,
-   75
+   75,
+   76
   ],
   "titles": [
    "The Only Believer at Home",
    "The Anniversary Letter",
-   "The Surprise She Almost Spoiled"
+   "The Surprise She Almost Spoiled",
+   "The Price of Fitting In"
   ],
   "starts": [
    0.0,
    1028.8,
-   3460.44
+   3460.44,
+   6094.88
   ],
-  "dur": 6094.88
+  "dur": 7410.83
  }
 ]
