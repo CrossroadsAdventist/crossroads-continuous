@@ -255,13 +255,13 @@
    "The Face in the Mirror"
   ],
   "starts": [
-   0,
+   0.0,
    1876.8,
    3442.4,
    4794.52,
    6142.62
   ],
-  "dur": 7922.24
+  "dur": 7930.4
  },
  {
   "file": "continuous-s2-part7.mp3",
@@ -284,7 +284,7 @@
    "A Seat at the Table"
   ],
   "starts": [
-   0,
+   0.0,
    1028.05,
    1857.5,
    3222.66,
