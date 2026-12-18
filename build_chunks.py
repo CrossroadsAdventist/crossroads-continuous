@@ -47,6 +47,13 @@ for e in s3eps:
     fname = e["file"].rsplit("/", 1)[-1]
     p = BASE / "player-deploy-s2" / fname
     seasons["s2"].append({"n": e["n"], "title": e["title"], "file": str(p), "dur": dur(p)})
+# Season 4 (from Ep83, 2026-12-18): same arrangement — audio in the S2
+# repo, episodes join the s2 chunk stream.
+s4eps = json.loads((BASE / "player-deploy-s4" / "episodes.json").read_text())
+for e in s4eps:
+    fname = e["file"].rsplit("/", 1)[-1]
+    p = BASE / "player-deploy-s2" / fname
+    seasons["s2"].append({"n": e["n"], "title": e["title"], "file": str(p), "dur": dur(p)})
 seasons["s2"].sort(key=lambda it: it["n"])
 
 manifest = []

@@ -451,14 +451,17 @@
   "season": "s2",
   "part": 14,
   "episodes": [
-   82
+   82,
+   83
   ],
   "titles": [
-   "The Apology I Deleted"
+   "The Apology I Deleted",
+   "The Seat I Saved"
   ],
   "starts": [
-   0.0
+   0.0,
+   1296.35
   ],
-  "dur": 1296.35
+  "dur": 2154.1
  }
 ]
