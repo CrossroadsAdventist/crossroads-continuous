@@ -203,11 +203,11 @@
   "starts": [
    0.0,
    1956.25,
-   3526.28,
+   3526.27,
    4480.81,
    6009.81
   ],
-  "dur": 7511.14
+  "dur": 7511.13
  },
  {
   "file": "continuous-s2-part5.mp3",
@@ -425,16 +425,25 @@
   "part": 13,
   "episodes": [
    77,
-   78
+   78,
+   79,
+   80,
+   81
   ],
   "titles": [
    "Running on Empty",
-   "The Odd One Out"
+   "The Odd One Out",
+   "On the Clock",
+   "The Talent Show",
+   "The Essay I Didn't Write"
   ],
   "starts": [
    0.0,
-   1321.53
+   1321.53,
+   2533.47,
+   3913.64,
+   5921.8
   ],
-  "dur": 2533.47
+  "dur": 6869.56
  }
 ]
