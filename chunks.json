@@ -452,16 +452,22 @@
   "part": 14,
   "episodes": [
    82,
-   83
+   83,
+   84,
+   85
   ],
   "titles": [
    "The Apology I Deleted",
-   "The Seat I Saved"
+   "The Seat I Saved",
+   "The Recipe Card",
+   "The Praise That Stung"
   ],
   "starts": [
    0.0,
-   1296.35
+   1296.35,
+   2154.1,
+   3327.44
   ],
-  "dur": 2154.1
+  "dur": 4590.86
  }
 ]
