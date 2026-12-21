@@ -475,5 +475,23 @@
    5974.52
   ],
   "dur": 7141.79
+ },
+ {
+  "file": "continuous-s2-part15.mp3",
+  "season": "s2",
+  "part": 15,
+  "episodes": [
+   88,
+   89
+  ],
+  "titles": [
+   "The Group Chat",
+   "The Spare Room"
+  ],
+  "starts": [
+   0.0,
+   850.53
+  ],
+  "dur": 2313.95
  }
 ]
