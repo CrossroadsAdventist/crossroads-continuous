@@ -484,20 +484,26 @@
    88,
    89,
    90,
-   91
+   91,
+   92,
+   93
   ],
   "titles": [
    "The Group Chat",
    "The Spare Room",
    "The Second Chair",
-   "The Last Word"
+   "The Last Word",
+   "The Borrowed Skates",
+   "The Group Project"
   ],
   "starts": [
    0.0,
    850.53,
    2313.95,
-   3586.29
+   3586.29,
+   4967.57,
+   6131.52
   ],
-  "dur": 4967.57
+  "dur": 7618.57
  }
 ]
